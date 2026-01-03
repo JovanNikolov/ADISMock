@@ -4,8 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="17eb9e68-8302-47c4-86c2-b3a8f98906f8" name="Changes" comment="translated to macedonian">
-      <change beforePath="$PROJECT_DIR$/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/index.html" afterDir="false" />
+    <list default="true" id="17eb9e68-8302-47c4-86c2-b3a8f98906f8" name="Changes" comment="translated to macedonian2">
+      <change beforePath="$PROJECT_DIR$/src/App.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/App.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/App.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/App.tsx" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -80,7 +81,7 @@
       <option name="presentableId" value="Default" />
       <updated>1767372048915</updated>
       <workItem from="1767372049952" duration="4074000" />
-      <workItem from="1767466753496" duration="3074000" />
+      <workItem from="1767466753496" duration="3468000" />
     </task>
     <task id="LOCAL-00001" summary="init vite">
       <option name="closed" value="true" />
@@ -106,7 +107,15 @@
       <option name="project" value="LOCAL" />
       <updated>1767469731207</updated>
     </task>
-    <option name="localTasksCounter" value="4" />
+    <task id="LOCAL-00004" summary="translated to macedonian2">
+      <option name="closed" value="true" />
+      <created>1767469874395</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1767469874395</updated>
+    </task>
+    <option name="localTasksCounter" value="5" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -116,6 +125,7 @@
     <MESSAGE value="init vite" />
     <MESSAGE value="base, english page" />
     <MESSAGE value="translated to macedonian" />
-    <option name="LAST_COMMIT_MESSAGE" value="translated to macedonian" />
+    <MESSAGE value="translated to macedonian2" />
+    <option name="LAST_COMMIT_MESSAGE" value="translated to macedonian2" />
   </component>
 </project>

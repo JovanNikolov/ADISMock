@@ -26,6 +26,14 @@ interface ShippingInfo {
   method: 'standard' | 'express' | 'overnight'
 }
 
+interface PaymentInfo {
+  paymentMethod: 'visa' | 'mastercard'
+  cardNumber: string
+  cardHolder: string
+  expiryDate: string
+  cvv: string
+}
+
 function App() {
   const [cart, setCart] = useState<CartItem[]>([])
   const [favorites, setFavorites] = useState<number[]>([])
@@ -37,6 +45,13 @@ function App() {
     zipCode: '',
     country: '',
     method: 'standard'
+  })
+  const [paymentInfo, setPaymentInfo] = useState<PaymentInfo>({
+    paymentMethod: 'visa',
+    cardNumber: '',
+    cardHolder: '',
+    expiryDate: '',
+    cvv: ''
   })
 
   const products: Product[] = [
@@ -398,6 +413,75 @@ function App() {
                     </label>
                   </div>
                 </div>
+
+                <div className="payment-section">
+                  <h4>Метод на плаќање</h4>
+                  <div className="payment-methods">
+                    <label className="payment-method-option">
+                      <input
+                        type="radio"
+                        value="visa"
+                        checked={paymentInfo.paymentMethod === 'visa'}
+                        onChange={(e) => setPaymentInfo(prev => ({...prev, paymentMethod: e.target.value as any}))}
+                      />
+                      <span className="payment-logo">💳 Visa</span>
+                    </label>
+                    <label className="payment-method-option">
+                      <input
+                        type="radio"
+                        value="mastercard"
+                        checked={paymentInfo.paymentMethod === 'mastercard'}
+                        onChange={(e) => setPaymentInfo(prev => ({...prev, paymentMethod: e.target.value as any}))}
+                      />
+                      <span className="payment-logo">💳 Mastercard</span>
+                    </label>
+                  </div>
+
+                  <div className="form-group">
+                    <label>Број на картичка</label>
+                    <input
+                      type="text"
+                      value={paymentInfo.cardNumber}
+                      onChange={(e) => setPaymentInfo(prev => ({...prev, cardNumber: e.target.value}))}
+                      placeholder="1234 5678 9012 3456"
+                      maxLength={19}
+                    />
+                  </div>
+
+                  <div className="form-group">
+                    <label>Име на сопственикот</label>
+                    <input
+                      type="text"
+                      value={paymentInfo.cardHolder}
+                      onChange={(e) => setPaymentInfo(prev => ({...prev, cardHolder: e.target.value}))}
+                      placeholder="Петар Петровски"
+                    />
+                  </div>
+
+                  <div className="form-row">
+                    <div className="form-group">
+                      <label>Датум на истекување</label>
+                      <input
+                        type="text"
+                        value={paymentInfo.expiryDate}
+                        onChange={(e) => setPaymentInfo(prev => ({...prev, expiryDate: e.target.value}))}
+                        placeholder="ММ/ГГ"
+                        maxLength={5}
+                      />
+                    </div>
+                    <div className="form-group">
+                      <label>CVV</label>
+                      <input
+                        type="text"
+                        value={paymentInfo.cvv}
+                        onChange={(e) => setPaymentInfo(prev => ({...prev, cvv: e.target.value}))}
+                        placeholder="123"
+                        maxLength={3}
+                      />
+                    </div>
+                  </div>
+                </div>
+
                 <button className="btn btn-primary place-order-btn" onClick={() => {
                   alert('Нарачката е успешно поставена! (Ова е примерок)')
                   setShowShipping(false)
