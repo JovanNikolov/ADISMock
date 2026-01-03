@@ -43,70 +43,70 @@ function App() {
     {
       id: 1,
       name: "Logitech G Pro X Superlight",
-      category: "Gaming Mouse",
+      category: "Гејмерски глушец",
       brand: "Logitech",
       rating: 4.8,
-      image: "https://via.placeholder.com/300x250/1a1a2e/eee?text=G+Pro+X",
-      price: 149.99,
-      originalPrice: 179.99,
+      image: "https://i.rtings.com/assets/products/L0FFdXlU/logitech-g-pro-x-superlight-2/design-large.jpg?format=auto",
+      price: 8999,
+      originalPrice: 9999,
       inStock: true,
-      features: ["25K DPI", "Wireless", "63g Weight", "RGB"]
+      features: ["25K DPI", "Безжичен", "63g тежина", "RGB"]
     },
     {
       id: 2,
       name: "Corsair K95 RGB Platinum XT",
-      category: "Gaming Keyboard",
+      category: "Гејмерска тастатура",
       brand: "Corsair",
       rating: 4.7,
-      image: "https://via.placeholder.com/300x250/16213e/eee?text=K95+RGB",
-      price: 199.99,
+      image: "https://i5.walmartimages.com/seo/CORSAIR-K95-RGB-PLATINUM-XT-Mechanical-Gaming-Keyboard-Backlit-RGB-LED-CHERRY-MX-SPEED-RGB-Silver-Black_f1316ab1-16eb-46eb-95f8-77e67fdb64d3_1.973f2e84063aebe21d5798a8bd5029a3.jpeg",
+      price: 11499,
       inStock: true,
-      features: ["Cherry MX Speed", "RGB", "Media Keys", "Macro Keys"]
+      features: ["Cherry MX Speed", "RGB", "Медиа копчиња", "Макро копчиња"]
     },
     {
       id: 3,
       name: "SteelSeries Arctis 7P",
-      category: "Gaming Headset",
+      category: "Гејмерски слушалки",
       brand: "SteelSeries",
       rating: 4.6,
-      image: "https://via.placeholder.com/300x250/0f4c75/eee?text=Arctis+7P",
-      price: 159.99,
-      originalPrice: 189.99,
+      image: "https://m.media-amazon.com/images/I/71mCQMGaxtL.jpg",
+      price: 9599,
+      originalPrice: 11599,
       inStock: true,
-      features: ["Wireless", "24h Battery", "7.1 Surround", "Retractable Mic"]
+      features: ["Безжичен", "24ч батерија", "7.1 Surround", "Извлечлив микрофон"]
     },
     {
       id: 4,
       name: "Razer DeathAdder V3",
-      category: "Gaming Mouse",
+      category: "Гејмерски глушец",
       brand: "Razer",
       rating: 4.5,
-      image: "https://via.placeholder.com/300x250/3282b8/eee?text=DeathAdder",
-      price: 89.99,
+      image: "https://i.rtings.com/assets/products/pE9wZ2xy/razer-deathadder-v3/design-large.jpg?format=auto",
+      price: 5499,
       inStock: true,
-      features: ["30K DPI", "Ergonomic", "90h Battery", "HyperSpeed"]
+      features: ["30K DPI", "Ергономски", "90ч батерија", "HyperSpeed"]
     },
     {
       id: 5,
       name: "HyperX Cloud Alpha",
-      category: "Gaming Headset",
+      category: "Гејмерски слушалки",
       brand: "HyperX",
       rating: 4.4,
-      image: "https://via.placeholder.com/300x250/8b5cf6/eee?text=Cloud+Alpha",
-      price: 99.99,
+      image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThW9LEKbsdlpeYUSqXYm9LAmczfLU_ows1ug&s",
+      price: 5999,
       inStock: false,
-      features: ["Dual Chamber", "Detachable Mic", "Memory Foam", "50mm Drivers"]
+      features: ["Dual Chamber", "Извлечлив микрофон", "Memory Foam", "50mm звучници"]
     },
     {
       id: 6,
       name: "Keychron K2 Wireless",
-      category: "Gaming Keyboard",
+      category: "Гејмерска тастатура",
       brand: "Keychron",
       rating: 4.3,
-      image: "https://via.placeholder.com/300x250/ef4444/eee?text=K2+Wireless",
-      price: 79.99,
+      image: "https://keychron.com.es/cdn/shop/products/Keychron-K2-wireless-mechanical-keyboard-for-Mac-Windows-iOS-Gateron-switch-brown-with-type-C-RGB-white-backlight-exclusive-color.jpg?v=1750817613&width=1214",
+      price: 6499,
       inStock: true,
-      features: ["Hot-Swappable", "RGB", "Wireless", "75% Layout"]
+      features: ["Hot-Swappable", "RGB", "Безжичен", "75% распоред"]
     }
   ]
 
@@ -156,9 +156,9 @@ function App() {
 
   const getShippingCost = () => {
     switch(shippingInfo.method) {
-      case 'express': return 15.99
-      case 'overnight': return 29.99
-      default: return 5.99
+      case 'express': return 199
+      case 'overnight': return 399
+      default: return 99
     }
   }
 
@@ -167,23 +167,23 @@ function App() {
       <header className="header">
         <div className="container">
           <div className="logo">
-            <h1>🎮 GamerHub</h1>
+            <h1>🎮 Галантерико</h1>
           </div>
           <nav className="nav">
-            <a href="#home">Home</a>
-            <a href="#products">Products</a>
-            <a href="#brands">Brands</a>
-            <a href="#deals">Deals</a>
-            <a href="#support">Support</a>
+            <a href="#home">Почетна</a>
+            <a href="#products">Производи</a>
+            <a href="#brands">Брендови</a>
+            <a href="#deals">Попусти</a>
+            <a href="#support">Поддршка</a>
           </nav>
           <div className="header-actions">
             <button className="icon-btn" onClick={() => setShowCart(true)}>
-              🛒 Cart ({cart.reduce((sum, item) => sum + item.quantity, 0)})
+              🛒 Кошничка ({cart.reduce((sum, item) => sum + item.quantity, 0)})
             </button>
             <button className="icon-btn">
-              ❤️ Favorites ({favorites.length})
+              ❤️ Омилени ({favorites.length})
             </button>
-            <button className="btn btn-primary">Login</button>
+            <button className="btn btn-primary">Најава</button>
           </div>
         </div>
       </header>
@@ -192,16 +192,16 @@ function App() {
         <section className="hero">
           <div className="container">
             <div className="hero-content">
-              <h1>Level Up Your Gaming Setup</h1>
-              <p>Premium gaming peripherals from top brands. Mice, keyboards, headsets and more.</p>
-              <button className="btn btn-large btn-primary">Shop Now</button>
+              <h1>Подобри го твојот гејмерски сетап</h1>
+              <p>Премиум гејмерска периферија од врвни брендови. Глувчиња, тастатури, слушалки и многу повеќе.</p>
+              <button className="btn btn-large btn-primary">Купи сега</button>
             </div>
           </div>
         </section>
 
         <section className="featured-products">
           <div className="container">
-            <h2>Featured Products</h2>
+            <h2>Издвоени производи</h2>
             <div className="products-grid">
               {products.map(product => (
                 <div key={product.id} className="product-card">
@@ -214,10 +214,10 @@ function App() {
                       ❤️
                     </button>
                     {product.originalPrice && (
-                      <div className="sale-badge">SALE</div>
+                      <div className="sale-badge">ПОПУСТ</div>
                     )}
                     {!product.inStock && (
-                      <div className="out-of-stock">Out of Stock</div>
+                      <div className="out-of-stock">Нема на залиха</div>
                     )}
                   </div>
                   <div className="product-info">
@@ -233,9 +233,9 @@ function App() {
                       <span className="rating">⭐ {product.rating}</span>
                       <div className="price-section">
                         {product.originalPrice && (
-                          <span className="original-price">${product.originalPrice}</span>
+                          <span className="original-price">МКД {product.originalPrice}</span>
                         )}
-                        <span className="price">${product.price}</span>
+                        <span className="price">МКД {product.price}</span>
                       </div>
                     </div>
                     <button
@@ -243,7 +243,7 @@ function App() {
                       onClick={() => addToCart(product)}
                       disabled={!product.inStock}
                     >
-                      {product.inStock ? 'Add to Cart' : 'Out of Stock'}
+                      {product.inStock ? 'Додај во кошничка' : 'Нема на залиха'}
                     </button>
                   </div>
                 </div>
@@ -254,43 +254,20 @@ function App() {
 
         <section className="suggestions">
           <div className="container">
-            <h2>Recommended for You</h2>
+            <h2>Препорачано за вас</h2>
             <div className="suggestions-grid">
               {suggestions.map(product => (
                 <div key={product.id} className="suggestion-card">
                   <img src={product.image} alt={product.name} />
                   <div className="suggestion-info">
                     <h4>{product.name}</h4>
-                    <span className="suggestion-price">${product.price}</span>
+                    <span className="suggestion-price">МКД {product.price}</span>
                     <button className="btn btn-small btn-secondary" onClick={() => addToCart(product)}>
-                      Add to Cart
+                      Додај во кошничка
                     </button>
                   </div>
                 </div>
               ))}
-            </div>
-          </div>
-        </section>
-
-        <section className="stats">
-          <div className="container">
-            <div className="stats-grid">
-              <div className="stat-card">
-                <h3>1000+</h3>
-                <p>Gaming Products</p>
-              </div>
-              <div className="stat-card">
-                <h3>50K+</h3>
-                <p>Happy Customers</p>
-              </div>
-              <div className="stat-card">
-                <h3>24/7</h3>
-                <p>Customer Support</p>
-              </div>
-              <div className="stat-card">
-                <h3>Fast</h3>
-                <p>Free Shipping</p>
-              </div>
             </div>
           </div>
         </section>
@@ -301,12 +278,12 @@ function App() {
         <div className="modal-overlay" onClick={() => setShowCart(false)}>
           <div className="modal cart-modal" onClick={(e) => e.stopPropagation()}>
             <div className="modal-header">
-              <h3>Shopping Cart</h3>
+              <h3>Кошничка за купување</h3>
               <button className="close-btn" onClick={() => setShowCart(false)}>✕</button>
             </div>
             <div className="modal-content">
               {cart.length === 0 ? (
-                <p className="empty-cart">Your cart is empty</p>
+                <p className="empty-cart">Вашата кошничка е празна</p>
               ) : (
                 <>
                   <div className="cart-items">
@@ -315,7 +292,7 @@ function App() {
                         <img src={item.image} alt={item.name} />
                         <div className="item-info">
                           <h4>{item.name}</h4>
-                          <p>${item.price}</p>
+                          <p>МКД {item.price}</p>
                         </div>
                         <div className="quantity-controls">
                           <button onClick={() => updateQuantity(item.id, item.quantity - 1)}>-</button>
@@ -328,19 +305,19 @@ function App() {
                   </div>
                   <div className="cart-summary">
                     <div className="summary-line">
-                      <span>Subtotal: ${getCartTotal().toFixed(2)}</span>
+                      <span>Меѓузбир: МКД {getCartTotal()}</span>
                     </div>
                     <div className="summary-line">
-                      <span>Shipping: ${getShippingCost().toFixed(2)}</span>
+                      <span>Достава: МКД {getShippingCost()}</span>
                     </div>
                     <div className="summary-line total">
-                      <span>Total: ${(getCartTotal() + getShippingCost()).toFixed(2)}</span>
+                      <span>Вкупно: МКД {(getCartTotal() + getShippingCost())}</span>
                     </div>
                     <button className="btn btn-primary checkout-btn" onClick={() => {
                       setShowCart(false)
                       setShowShipping(true)
                     }}>
-                      Proceed to Checkout
+                      Продолжи кон наплата
                     </button>
                   </div>
                 </>
@@ -355,55 +332,42 @@ function App() {
         <div className="modal-overlay" onClick={() => setShowShipping(false)}>
           <div className="modal shipping-modal" onClick={(e) => e.stopPropagation()}>
             <div className="modal-header">
-              <h3>Shipping Information</h3>
+              <h3>Информации за достава</h3>
               <button className="close-btn" onClick={() => setShowShipping(false)}>✕</button>
             </div>
             <div className="modal-content">
               <div className="shipping-form">
                 <div className="form-group">
-                  <label>Address</label>
+                  <label>Адреса</label>
                   <input
                     type="text"
                     value={shippingInfo.address}
                     onChange={(e) => setShippingInfo(prev => ({...prev, address: e.target.value}))}
-                    placeholder="123 Main Street"
+                    placeholder="Илинденска 123"
                   />
                 </div>
                 <div className="form-row">
                   <div className="form-group">
-                    <label>City</label>
+                    <label>Град</label>
                     <input
                       type="text"
                       value={shippingInfo.city}
                       onChange={(e) => setShippingInfo(prev => ({...prev, city: e.target.value}))}
-                      placeholder="New York"
+                      placeholder="Скопје"
                     />
                   </div>
                   <div className="form-group">
-                    <label>ZIP Code</label>
+                    <label>Поштенски број</label>
                     <input
                       type="text"
                       value={shippingInfo.zipCode}
                       onChange={(e) => setShippingInfo(prev => ({...prev, zipCode: e.target.value}))}
-                      placeholder="10001"
+                      placeholder="1000"
                     />
                   </div>
                 </div>
-                <div className="form-group">
-                  <label>Country</label>
-                  <select
-                    value={shippingInfo.country}
-                    onChange={(e) => setShippingInfo(prev => ({...prev, country: e.target.value}))}
-                  >
-                    <option value="">Select Country</option>
-                    <option value="US">United States</option>
-                    <option value="CA">Canada</option>
-                    <option value="UK">United Kingdom</option>
-                    <option value="DE">Germany</option>
-                  </select>
-                </div>
                 <div className="shipping-methods">
-                  <h4>Shipping Method</h4>
+                  <h4>Метод на достава</h4>
                   <div className="method-options">
                     <label className="method-option">
                       <input
@@ -412,7 +376,7 @@ function App() {
                         checked={shippingInfo.method === 'standard'}
                         onChange={(e) => setShippingInfo(prev => ({...prev, method: e.target.value as any}))}
                       />
-                      <span>Standard (5-7 days) - $5.99</span>
+                      <span>Стандардна (5-7 дена) - МКД 99</span>
                     </label>
                     <label className="method-option">
                       <input
@@ -421,7 +385,7 @@ function App() {
                         checked={shippingInfo.method === 'express'}
                         onChange={(e) => setShippingInfo(prev => ({...prev, method: e.target.value as any}))}
                       />
-                      <span>Express (2-3 days) - $15.99</span>
+                      <span>Експресна (2-3 дена) - МКД 199</span>
                     </label>
                     <label className="method-option">
                       <input
@@ -430,52 +394,22 @@ function App() {
                         checked={shippingInfo.method === 'overnight'}
                         onChange={(e) => setShippingInfo(prev => ({...prev, method: e.target.value as any}))}
                       />
-                      <span>Overnight (1 day) - $29.99</span>
+                      <span>Преку ноќ (1 ден) - МКД 399</span>
                     </label>
                   </div>
                 </div>
                 <button className="btn btn-primary place-order-btn" onClick={() => {
-                  alert('Order placed successfully! (This is a mock)')
+                  alert('Нарачката е успешно поставена! (Ова е примерок)')
                   setShowShipping(false)
                   setCart([])
                 }}>
-                  Place Order - ${(getCartTotal() + getShippingCost()).toFixed(2)}
+                  Постави нарачка - МКД {(getCartTotal() + getShippingCost())}
                 </button>
               </div>
             </div>
           </div>
         </div>
       )}
-
-      <footer className="footer">
-        <div className="container">
-          <div className="footer-content">
-            <div className="footer-section">
-              <h4>GamerHub</h4>
-              <p>Your ultimate destination for gaming peripherals</p>
-            </div>
-            <div className="footer-section">
-              <h4>Quick Links</h4>
-              <ul>
-                <li><a href="#about">About</a></li>
-                <li><a href="#careers">Careers</a></li>
-                <li><a href="#contact">Contact</a></li>
-              </ul>
-            </div>
-            <div className="footer-section">
-              <h4>Support</h4>
-              <ul>
-                <li><a href="#help">Help Center</a></li>
-                <li><a href="#refunds">Returns</a></li>
-                <li><a href="#shipping">Shipping Info</a></li>
-              </ul>
-            </div>
-          </div>
-          <div className="footer-bottom">
-            <p>&copy; 2024 GamerHub. All rights reserved.</p>
-          </div>
-        </div>
-      </footer>
     </div>
   )
 }
